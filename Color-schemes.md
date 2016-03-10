@@ -1,9 +1,9 @@
 Twenty Sixteen provides customization for five colors:
-* Background
-* Page Background
-* Link
-* Main Text
-* Secondary Text
+* [[Background Color]]
+* [[Page Background Color]]
+* [[Link Color]]
+* [[Main Text Color]]
+* [[Secondary Text Color]]
 
 Five built-in color schemes apply the following values:
 
